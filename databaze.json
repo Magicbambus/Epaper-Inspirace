@@ -1,0 +1,68 @@
+{
+  "verze": 2,
+  "polozky": [
+    {
+      "id": 1,
+      "typ": "recept",
+      "nazev": "Jablečný pohár s vločkami",
+      "potreby": "1 jablko, 150 g bílého jogurtu, 3 lžíce vloček, špetka skořice.",
+      "postup": "Jablko nastrouhej a promíchej se skořicí. Do skleničky střídavě vrstvi jogurt, vločky a jablko. Nech deset minut odležet."
+    },
+    {
+      "id": 2,
+      "typ": "tvoreni",
+      "nazev": "Město z písmen",
+      "potreby": "Papír, tužka a pastelky. Pro 1. až 3. třídu, asi 25 minut.",
+      "postup": "Každý napíše velkými písmeny své jméno a z písmen vytvoří domy. Doplní okna a ulice. Spojte kresby vedle sebe a vymyslete název města."
+    },
+    {
+      "id": 3,
+      "typ": "svicky",
+      "nazev": "Vzorník barev vosku",
+      "potreby": "Papírové kartičky, tužka a vychladlé vzorky vosku.",
+      "postup": "Ke každému vzorku si poznamenej druh vosku, barvivo a použité množství. Porovnej odstíny za denního světla a vyfoť je vedle bílé kartičky."
+    },
+    {
+      "id": 4,
+      "typ": "recept",
+      "nazev": "Bylinkový tvaroh",
+      "potreby": "250 g tvarohu, 2 lžíce jogurtu, pažitka, sůl a pár kapek citronu.",
+      "postup": "Pažitku omyj a pokrájej. Tvaroh rozmíchej s jogurtem. Přidej pažitku, citron a trochu soli. Podávej na čerstvém chlebu."
+    },
+    {
+      "id": 5,
+      "typ": "tvoreni",
+      "nazev": "Příběh ze čtyř obrázků",
+      "potreby": "Papír a pastelky. Pro 2. až 5. třídu, asi 30 minut.",
+      "postup": "Přeložte papír na čtvrtiny a rozložte ho. Do prvního pole děti nakreslí hrdinu, do druhého místo a do třetího překážku. Závěr dokreslí kamarád."
+    },
+    {
+      "id": 6,
+      "typ": "svicky",
+      "nazev": "Deník výroby",
+      "potreby": "Sešit, štítky a fotografie hotových svíček.",
+      "postup": "Každé várce dej číslo. Zapiš typ vosku, označení knotu, průměr nádoby a datum výroby. Při dalším porovnání změň jen jeden parametr."
+    },
+    {
+      "id": 7,
+      "typ": "recept",
+      "nazev": "Banánový koktejl",
+      "potreby": "1 zralý banán, 200 ml mléka, 1 lžička kakaa a špetka skořice.",
+      "postup": "Oloupaný banán nakrájej a rozmixuj s mlékem a kakaem. Nalij do sklenice a posyp skořicí."
+    },
+    {
+      "id": 8,
+      "typ": "tvoreni",
+      "nazev": "Mapa zvuků",
+      "potreby": "Papír, tužka a klidné místo. Pro 1. až 5. třídu, 15 minut.",
+      "postup": "Děti udělají doprostřed papíru tečku. Minutu poslouchají okolí. Každý zvuk zakreslí jednoduchou značkou ve směru, odkud ho slyšely. Porovnejte mapy."
+    },
+    {
+      "id": 9,
+      "typ": "svicky",
+      "nazev": "Vlastní etiketa",
+      "potreby": "Papír, pravítko, fixy a krabička na hotovou svíčku.",
+      "postup": "Načrtni obrys přední strany krabičky. Navrhni tři varianty názvu a jednoduchý motiv vůně. Vyber tu, která se dá přečíst i z větší vzdálenosti."
+    }
+  ]
+}
